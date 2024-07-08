@@ -1,4 +1,4 @@
-Welcome to the tauri_react_vite_ts_script_antd_i18next_tokio_styled_v1 wiki!
+Welcome to the tauri_react_vite_ts_script_antd_i18next_tokio_styled_v2 wiki!
 
 Instructions to your preferred editor: 
 * [RustRover: Run and debug](./RustRover:-Run-and-debug)
