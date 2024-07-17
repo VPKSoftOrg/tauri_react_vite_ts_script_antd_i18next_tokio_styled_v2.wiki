@@ -24,7 +24,7 @@ i18n!();
 use rust_i18n::t;
 ```
 
-2. Sample usage
+3. Sample usage
 
 ```rust
 fn my_error(file_name: &str) -> String {
