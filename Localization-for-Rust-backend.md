@@ -18,6 +18,12 @@ extern crate rust_i18n;
 i18n!();   
 ```
 
+2. Use the macro in the respective file
+
+```rust
+use rust_i18n::t;
+```
+
 2. Sample usage
 
 ```rust
